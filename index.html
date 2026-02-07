@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More Vocab</title>
+    <meta name="description"
+        content="İngilizce kelime öğrenmeyi eğlenceli, interaktif ve modern bir deneyime dönüştüren premium bir uygulama.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.0.0/css/flag-icons.min.css" />
+    <link rel="stylesheet" href="style.css">
+
+    <!-- SEO & Open Graph -->
+    <meta property="og:title" content="More Vocab - Kelime Hazneni Geliştir">
+    <meta property="og:description"
+        content="İngilizce kelime öğrenmeyi eğlenceli, interaktif ve modern bir deneyime dönüştüren premium uygulama.">
+    <meta property="og:image" content="assets/resilient.png">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MobileApplication",
+      "name": "More Vocab",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "EducationApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- Background Elements -->
+    <div class="background-mesh">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">More Vocab.</a>
+            <div class="nav-controls">
+                <!-- Premium Language Toggle -->
+                <div class="lang-toggle-wrapper" id="lang-toggle-component">
+                    <div class="toggle-track">
+                        <span class="track-label label-tr">TR</span>
+                        <span class="track-label label-en">EN</span>
+                        <div class="toggle-handle">
+                            <img src="assets/turkishflag.jpg" alt="TR" class="country-icon img-tr">
+                            <img src="assets/usaflag.jpg" alt="US" class="country-icon img-us">
+                        </div>
+                    </div>
+                </div>
+                <a href="#download" class="btn btn-primary" data-i18n="nav_download">İndir</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge" data-i18n="hero_badge">✨ Günde 5 Dakika Ayır</span>
+                <h1 class="hero-title"><span data-i18n="hero_title_prefix">Kelime Hazneni</span> <span
+                        class="gradient-text" data-i18n="hero_title_highlight">Geliştir!</span></h1>
+                <p class="hero-subtitle" data-i18n="hero_subtitle">Biliyorsan sağa, bilmiyorsan sola kaydır. Akıllı
+                    algoritmamız sana belirli
+                    sıklıklarla bilmediğin kelimeleri tekrar göstersin.</p>
+                <div class="hero-buttons">
+                    <a href="https://apps.apple.com/tr/app/more-vocab/id6758567377?l=tr" class="store-btn"
+                        target="_blank">
+                        <i class="fa-brands fa-apple"></i>
+                        <div class="store-btn-text">
+                            <span>Download on the</span>
+                            <strong>App Store</strong>
+                        </div>
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.morevocab.more_vocab" class="store-btn"
+                        target="_blank">
+                        <i class="fa-brands fa-google-play"></i>
+                        <div class="store-btn-text">
+                            <span>GET IT ON</span>
+                            <strong>Google Play</strong>
+                        </div>
+                    </a>
+                </div>
+                <div class="stats">
+                    <div class="stat-item">
+                        <strong>5+</strong>
+                        <span data-i18n="stat_modes">Oyun Modu</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>1000+</strong>
+                        <span data-i18n="stat_words">Kelime</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>4.9</strong>
+                        <span data-i18n="stat_stars">Yıldız</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="phone-mockup floating">
+                    <div class="screen-content">
+                        <div class="mock-ui">
+                            <div class="mock-card-stack">
+                                <div class="mock-card" data-index="2">
+                                    <img class="mock-image" src="assets/resilient.png" alt="Resilient">
+                                    <div class="mock-text">Resilient</div>
+                                    <div class="mock-controls">
+                                        <div class="mock-btn deny"><i class="fa-solid fa-xmark"></i></div>
+                                        <div class="mock-btn like"><i class="fa-solid fa-check"></i></div>
+                                    </div>
+                                </div>
+                                <div class="mock-card" data-index="1">
+                                    <img class="mock-image" src="assets/arbitrary.png" alt="Arbitrary">
+                                    <div class="mock-text">Arbitrary</div>
+                                    <div class="mock-controls">
+                                        <div class="mock-btn deny"><i class="fa-solid fa-xmark"></i></div>
+                                        <div class="mock-btn like"><i class="fa-solid fa-check"></i></div>
+                                    </div>
+                                </div>
+                                <div class="mock-card" data-index="0">
+                                    <img class="mock-image" src="assets/empirical.png" alt="Empirical">
+                                    <div class="mock-text">Empirical</div>
+                                    <div class="mock-controls">
+                                        <div class="mock-btn deny"><i class="fa-solid fa-xmark"></i></div>
+                                        <div class="mock-btn like"><i class="fa-solid fa-check"></i></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title"><span data-i18n="feat_title_prefix">Neden</span> <span class="gradient-text"
+                        data-i18n="feat_title_highlight">More Vocab?</span></h2>
+                <p class="section-subtitle" data-i18n="feat_subtitle">Öğrenme sürecini eğlenceli hale getiren özellikler
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card scroll-reveal">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3 data-i18n="feat_1_title">Kaydırarak Öğren</h3>
+                    <p data-i18n="feat_1_desc">Tinder stili kaydırma mekaniği ile pratik yap</p>
+                </div>
+
+                <div class="feature-card scroll-reveal" style="transition-delay: 100ms;">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 data-i18n="feat_2_title">Yanlışlarım Defteri</h3>
+                    <p data-i18n="feat_2_desc">Bilmediğin kelimeler otomatik kaydedilir</p>
+                </div>
+
+                <div class="feature-card scroll-reveal" style="transition-delay: 200ms;">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-gamepad"></i>
+                    </div>
+                    <h3 data-i18n="feat_3_title">Arcade Modu</h3>
+                    <p data-i18n="feat_3_desc">5 farklı mini oyunla eğlenerek öğren</p>
+                </div>
+
+                <div class="feature-card scroll-reveal" style="transition-delay: 300ms;">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-boxes-stacked"></i>
+                    </div>
+                    <h3 data-i18n="feat_4_title">Uygun Desteyi Seç</h3>
+                    <p data-i18n="feat_4_desc">Seviyene uygun kelime destelerini keşfet</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Trust Section -->
+    <section id="global-trust" class="global-trust-section">
+        <div class="globe-background">
+            <div class="globe-wireframe"></div>
+
+            <!-- Active User Markers Container -->
+            <div id="marker-container"></div>
+
+            <div class="glow-effect"></div>
+        </div>
+
+        <div class="container">
+            <div class="trust-content">
+                <div class="section-header" style="margin-bottom: 3rem;">
+                    <h2 class="section-title"><span class="light-text" data-i18n="global_title_prefix">Dünya
+                            Çapında</span> <span class="gradient-text" data-i18n="global_title_highlight">Bir
+                            Topluluk</span></h2>
+                    <p class="section-subtitle" data-i18n="global_subtitle">Her gün binlerce kişi More Vocab ile kelime
+                        haznesini geliştiriyor.</p>
+                </div>
+
+                <div class="stats-counter-row">
+                    <div class="stat-counter-item scroll-reveal">
+                        <span class="counter-value" id="live-user-count">28</span>
+                        <span class="counter-label" data-i18n="stat_active_users">Anlık Aktif Kullanıcı</span>
+                    </div>
+                    <div class="stat-counter-item scroll-reveal" style="transition-delay: 0.1s;">
+                        <span class="counter-value">7500+</span>
+                        <span class="counter-label" data-i18n="stat_words_learned">Şimdiye Kadar Öğrenilen Kelime</span>
+                    </div>
+                    <div class="stat-counter-item scroll-reveal" style="transition-delay: 0.2s;">
+                        <span class="counter-value">4.9</span>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="counter-label" data-i18n="stat_rating">Kullanıcı Puanı</span>
+                    </div>
+                </div>
+
+                <div class="reviews-grid">
+                    <!-- Review 1 -->
+                    <div class="review-card glass-card scroll-reveal float-anim-1">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User">
+                            </div>
+                            <div>
+                                <h4 data-i18n="review_1_name">Elif Yılmaz</h4>
+                                <span class="review-date" data-i18n="review_1_date">2 gün önce</span>
+                            </div>
+                        </div>
+                        <p data-i18n="review_1_text">"Yolda, otobüste geçen ölü zamanımı en iyi bu şekilde
+                            değerlendiriyorum. Kelimeler gerçekten aklımda kalıyor!"</p>
+                        <div class="review-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="review-card glass-card scroll-reveal float-anim-2" style="transition-delay: 0.15s;">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+                            </div>
+                            <div>
+                                <h4 data-i18n="review_2_name">Burak Demir</h4>
+                                <span class="review-date" data-i18n="review_2_date">1 hafta önce</span>
+                            </div>
+                        </div>
+                        <p data-i18n="review_2_text">"Arayüzü çok temiz ve modern. Sıkılmadan kelime çalışabildiğim tek
+                            uygulama."</p>
+                        <div class="review-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="review-card glass-card scroll-reveal float-anim-3" style="transition-delay: 0.3s;">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="User">
+                            </div>
+                            <div>
+                                <h4 data-i18n="review_3_name">Sarah J.</h4>
+                                <span class="review-date" data-i18n="review_3_date">3 gün önce</span>
+                            </div>
+                        </div>
+                        <p data-i18n="review_3_text">"Basit, etkili ve güzel. Dikkat dağıtan hiçbir şey yok, sadece
+                            öğreniyorsunuz."</p>
+                        <div class="review-rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <section id="download" class="cta-section">
+            <div class="container">
+                <div class="cta-box scroll-reveal">
+                    <h2 data-i18n="cta_title">Hemen Öğrenmeye Başla</h2>
+                    <p data-i18n="cta_desc">İngilizce kelime hazineni geliştirmek hiç bu kadar keyifli olmamıştı.</p>
+                    <div class="hero-buttons">
+                        <a href="https://apps.apple.com/tr/app/more-vocab/id6758567377?l=tr" class="store-btn"
+                            target="_blank">
+                            <i class="fa-brands fa-apple"></i>
+                            <div class="store-btn-text">
+                                <strong>App Store</strong>
+                            </div>
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.morevocab.more_vocab"
+                            class="store-btn" target="_blank">
+                            <i class="fa-brands fa-google-play"></i>
+                            <div class="store-btn-text">
+                                <strong>Google Play</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container footer-container">
+                <div class="footer-brand">
+                    <h3>More Vocab.</h3>
+                    <p>Created by Muammer Alpaydın</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://x.com/headmage_" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://www.instagram.com/muammer.alpayd/" target="_blank"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="https://github.com/alpaydinmuammer" target="_blank"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+</body>
+
+</html>
